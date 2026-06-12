@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">NoPhish</string>
+    <string name="chrome_url_accessibility_service_description">Memantau URL yang dibuka di Chrome untuk memberi peringatan phishing.</string>
 </resources>
